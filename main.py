@@ -1,13 +1,18 @@
-file = open("Codingal.txt","r")
-counter = 0
 
-content = file.read()
+file_read = open('Codingal.txt','r')
+print("File in Read Mode -")
+print(file_read.read())
+file_read.close()
 
-CoList = content.split("\n")
 
-for i in CoList:
-    if 1:
-        counter += 1
+file_write = open('Codingal.txt', 'w')
 
-print("This is a number of lines in the file")
-print(counter)
+file_write.write(" File in write mode ....")
+file_write.write("Hi! I am Penguin. I am 1 yr. old ")
+file_write.close()
+
+file_append = open('Codingal.txt', 'a')
+
+file_append.write(" \n File in append mode ....")
+file_append.write("Hi! I am Penguin. I am 1 yr. old ")
+file_append.close()
