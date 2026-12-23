@@ -1,5 +1,13 @@
-file = open('codingal.txt')
+file = open("Codingal.txt","r")
+counter = 0
 
-print(file.read())
+content = file.read()
 
-file.close()
+CoList = content.split("\n")
+
+for i in CoList:
+    if 1:
+        counter += 1
+
+print("This is a number of lines in the file")
+print(counter)
